@@ -1,0 +1,3 @@
+﻿export const API=process.env.NEXT_PUBLIC_API_URL||"http://localhost:4000";
+export async function authApi(path,body){const r=await fetch(`${API}${path}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(data.error||"Request failed");return data}
+export function saveWorkspaceSession(result){if(typeof window==="undefined")return;sessionStorage.setItem("business-core-access-token",result.accessToken||"");sessionStorage.setItem("business-core-session-token",result.sessionToken||"");sessionStorage.setItem("business-core-user",JSON.stringify(result.user||{}))}
