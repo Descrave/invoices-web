@@ -35,8 +35,8 @@ export default function PricingPage() {
           <div className="publicContainer">
             <div className="descravePlanGrid">
               <article className="descravePlanCard">
-                <span className="sectionKicker">ESSENTIAL BILLING</span>
-                <h2>Core Billing</h2>
+                <span className="sectionKicker">ESSENTIAL</span>
+                <h2>Core Business Suite</h2>
                 <div className="descravePrice"><strong>{money(corePrice)}</strong><span>/ month</span></div>
                 <p>For businesses that need clear quotes, accurate invoices and a straightforward way to manage customer billing.</p>
                 <div className="descraveUnlimited">Core tools included with an active subscription</div>
@@ -50,7 +50,7 @@ export default function PricingPage() {
 
               <article className="descravePlanCard featured">
                 <div className="descraveRecommended">BEST OVERALL VALUE</div>
-                <span className="sectionKicker">ALL SIX SETS INCLUDED</span>
+                <span className="sectionKicker">ALL SETS INCLUDED</span>
                 <h2>Complete Business Suite</h2>
                 <div className="descravePrice"><strong>{money(completePrice)}</strong><span>/ month</span></div>
                 <p>Everything in Core plus financial records, work management, post-invoice documents and standalone business tools.</p>
@@ -66,7 +66,7 @@ export default function PricingPage() {
 
             <div className="descraveAddOnIntro">
               <span className="sectionKicker">WHY CHOOSE COMPLETE?</span>
-              <h2>All Business Tools. Upgrade for {money(extra)} more.</h2>
+              <h2>All Business Tools. {money(extra)} more.</h2>
               <p>Upgrade from Core to Complete for one predictable monthly price.</p>
             </div>
             <div className="exactModuleGrid">

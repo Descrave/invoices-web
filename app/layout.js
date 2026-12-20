@@ -5,7 +5,7 @@ import "./stockControl.css";
 import "./setFStandalone.css";
 
 export const metadata = {
-  title: { default: "Business Core", template: "%s | Business Core" },
+  title: { default: "Descrave Business Suite", template: "%s | Descrave Business Suite" },
   description: "Quotes, jobs, invoices, payments and practical business records in one connected workspace.",
 };
 
