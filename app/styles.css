@@ -305,3 +305,42 @@
 
 /* E1C.1 grouped sidebar: one entitlement indicator per Set, no per-item locks */
 .sidebar .e1cGroupedNav{overflow-y:auto;overflow-x:hidden;min-height:0;gap:4px;padding-bottom:14px}.e1cNavGroup{display:block;flex:0 0 auto}.e1cGroupHead{width:100%;display:flex;align-items:center;gap:9px;text-align:left;border:1px solid transparent;background:transparent;color:var(--text);padding:10px 9px;border-radius:9px;cursor:pointer;min-height:53px}.e1cGroupHead:hover,.e1cGroupHead.expanded{background:var(--subtle)}.e1cGroupHead.restricted:not(.expanded){opacity:.7}.e1cSetLetter{display:grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:8px;background:rgba(15,108,189,.1);color:var(--brand);font-size:12px;font-weight:800}.e1cSetTitle{display:flex;flex-direction:column;gap:3px;font-weight:700;font-size:12px;min-width:0;flex:1}.e1cSetTitle small{font-size:10px;font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.e1cGroupState{font-size:10px;color:var(--muted);font-weight:700}.e1cGroupHead:not(.restricted) .e1cGroupState{color:var(--success)}.e1cChevron{font-size:13px;color:var(--muted)}.e1cGroupChildren{padding:3px 0 8px 15px;border-left:2px solid var(--stroke);margin-left:21px;display:flex;flex-direction:column;gap:2px}.e1cGroupChildren .nav{height:auto;min-height:35px;padding:8px 8px;gap:8px;font-size:12px}.e1cGroupChildren .nav svg{width:17px;height:17px;flex:none}.e1cGroupChildren .nav span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.e1cGroupedNav>.nav{flex:0 0 auto}.e1cGroupedNav .navSpacer{display:none}.e1cGroupedNav .nav:last-child{margin-top:2px}.e1cGroupHead:focus-visible{outline:2px solid var(--brand);outline-offset:2px}@media(max-width:720px){.sidebar .e1cGroupedNav{overflow-y:visible}.e1cGroupHead{min-height:49px}.e1cGroupChildren .nav{min-height:42px}}
+
+
+/* Descrave responsive harmonization: Time Billing and Rent Book */
+@media(max-width:900px){
+.timeBillingPage,.rentBookPage{width:100%;max-width:100%;min-width:0;overflow-x:hidden}
+.timeBillingPage .pageHeading,.rentBookPage .pageHeading,.rentBookPage .draftEditorHeader{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.timeBillingPage .timeToolbar,.rentBookPage .rentPeriodBar{display:flex;flex-wrap:wrap;gap:10px}
+.timeBillingPage .timeToolbar>*{min-width:0;max-width:100%}
+.timeBillingPage .timeStats,.rentBookPage .rentStats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.timeBillingPage .timeLayout{display:flex;flex-direction:column;gap:14px;min-width:0}
+.timeBillingPage .timeRegister,.timeBillingPage .billingTray{width:100%;min-width:0;max-width:100%}
+.timeBillingPage .timeRow{display:flex;flex-wrap:wrap;gap:9px;align-items:center;padding:13px;border:1px solid var(--stroke);border-radius:12px;margin-bottom:9px}
+.timeBillingPage .timeRow .timeActivity{flex:1 1 55%;min-width:0}
+.timeBillingPage .timeRow .timeDate,.timeBillingPage .timeRow .timeHours,.timeBillingPage .timeRow .timeValue{flex:1 1 115px;min-width:0}
+.timeBillingPage .timeActions{width:100%;display:flex;flex-wrap:wrap;gap:7px}
+.timeBillingPage .timeActions button{min-height:38px;white-space:normal}
+.timeBillingPage .timeMinutes{width:100%;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rentBookPage .rentBookCard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:13px}
+.rentBookPage .rentBookCard>*{min-width:0}.rentBookPage .rentBookFacts{align-items:flex-start}
+.rentBookPage .rentPeriodBar>*{flex:1 1 180px;min-width:0}
+.rentBookPage .rentSheetWrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rentBookPage .rentSheet{min-width:1100px}
+.rentBookPage .rentFooter{display:flex;flex-wrap:wrap;gap:12px}
+.rentBookPage .rentFooter>div{display:flex;flex-wrap:wrap;gap:9px}
+}
+@media(max-width:540px){
+.timeBillingPage .pageHeading h1,.rentBookPage .pageHeading h1{font-size:clamp(24px,7vw,31px)}
+.timeBillingPage .timeStats,.rentBookPage .rentStats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.timeBillingPage .choiceTabs{display:flex;overflow-x:auto;max-width:100%;gap:5px;padding-bottom:5px}
+.timeBillingPage .choiceTabs button{white-space:nowrap;flex-shrink:0}
+.timeBillingPage .timeRow .timeSelect{flex:0 0 26px}
+.timeBillingPage .timeRow .timeActivity{flex:1 1 calc(100% - 55px)}
+.timeBillingPage .timeActions button{flex:1 1 auto;padding:9px}
+.timeBillingPage .billingTray .field,.rentBookPage .rentPeriodBar .field{width:100%;min-width:0}
+.timeBillingPage .timeModal{width:min(96vw,600px);max-height:90dvh;overflow-y:auto}
+.rentBookPage .rentBookCard{grid-template-columns:minmax(0,1fr)}
+.rentBookPage .rentBookFacts{align-items:flex-start}
+.rentBookPage .rentFooter button{width:100%}
+}
