@@ -4,7 +4,7 @@ import Link from "next/link";
 const API=process.env.NEXT_PUBLIC_API_URL||"http://localhost:4000";
 const KEY="descrave-paystack-test-reference";
 const validRef=x=>/^dcr_[a-f0-9]{32}$/.test(x||"");
-const plans=[{code:"CORE",name:"Core Billing",price:"$4.99",description:"Quotes, drafts and invoices",features:["Quotes and estimates","Draft invoices","Invoice issuance"]},{code:"COMPLETE",name:"Complete Business Suite",price:"$11.99",description:"Everything your business needs",features:["All six module sets","Billing and accounting tools","Operations and business records"]}];
+const plans=[{code:"CORE",name:"Core Billing",price:"$6.99",description:"Quotes, drafts and invoices",features:["Quotes and estimates","Draft invoices","Invoice issuance"]},{code:"COMPLETE",name:"Complete Business Suite",price:"$13.99",description:"Everything your business needs",features:["All six module sets","Billing and accounting tools","Operations and business records"]}];
 const money=n=>Number.isFinite(Number(n))?`R ${Number(n).toFixed(2)}`:"Price unavailable";
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 export default function CheckoutPage(){
