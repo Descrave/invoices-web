@@ -344,3 +344,45 @@
 .rentBookPage .rentBookFacts{align-items:flex-start}
 .rentBookPage .rentFooter button{width:100%}
 }
+
+/* Stage 5D targeted workspace polish. Append ONCE to existing app/styles.css. */
+.dash{--s5d-border:#dce6f1;--s5d-shadow:0 14px 38px rgba(27,56,93,.055);background:linear-gradient(145deg,#f3f7fb,#f8fafc 65%)}
+.dash .sidebar{background:linear-gradient(180deg,#fff 0%,#f9fbfe 100%);border-right:1px solid var(--s5d-border);box-shadow:4px 0 22px rgba(23,58,97,.035)}
+.dash .sidebar .brand{font-weight:800;letter-spacing:-.025em}
+.dash .sidebar .nav{border-radius:10px;min-height:43px;transition:background .16s,color .16s}
+.dash .sidebar .nav:hover{background:#eaf3fb}
+.dash .sidebar .nav.active{background:#e6f1fc;color:#155c9a}
+.dash .workspace>header{min-height:64px;height:auto;padding:12px 24px;background:rgba(255,255,255,.96);box-shadow:0 2px 10px rgba(20,56,90,.035)}
+.dash .workspace>.tabs{background:#fff}
+.dash .dashboardHome{max-width:1450px;padding-top:32px}
+.dash .dashboardWelcome{padding:26px 30px;background:linear-gradient(115deg,#123d67,#176d94 68%,#188d98);border-radius:20px;color:#fff;box-shadow:0 16px 36px rgba(20,83,126,.18);align-items:center}
+.dash .dashboardWelcome .eyebrow{color:#b6e9fa;letter-spacing:.09em;font-size:11px;text-transform:uppercase}
+.dash .dashboardWelcome h1{font-size:clamp(27px,2.7vw,37px);line-height:1.15;letter-spacing:-.035em;margin:9px 0 11px;color:#fff}
+.dash .dashboardWelcome p{color:#e1f0fa;line-height:1.55;max-width:740px}
+.dash .dashboardWelcome .secondaryButton{background:#fff;color:#154e79;border:0;border-radius:11px;min-height:42px;padding:0 18px;font-weight:750;white-space:nowrap}
+.dash .s5dWelcomeTags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.dash .s5dWelcomeTags span{border:1px solid #ffffff55;background:#ffffff18;color:#f3fbff;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:700}
+.dash .dashboardMetric,.dash .dashboardPaymentPosition,.dash .dashboardQuickGrid button,.dash .dashboardSetNote{border:1px solid var(--s5d-border);box-shadow:var(--s5d-shadow);border-radius:16px}
+.dash .dashboardMetric{padding:22px;min-height:168px;gap:9px}
+.dash .dashboardMetric:before{width:4px;background:linear-gradient(#1a83bd,#6b75dc)}
+.dash .dashboardMetric strong{letter-spacing:-.03em}
+.dash .dashboardQuickGrid.s5dQuickGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.dash .s5dQuickGrid button{min-height:112px;padding:19px 20px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.dash .s5dQuickGrid button:hover{transform:translateY(-2px);border-color:#6da7d3;box-shadow:0 14px 32px rgba(20,75,125,.11)}
+.dash .s5dQuickGrid button:focus-visible,.dash .sidebar button:focus-visible{outline:3px solid #6db7ec;outline-offset:2px}
+.dash .s5dQuickGrid .s5dAiAction{background:linear-gradient(115deg,#eef6ff,#effbf8);border-color:#b9d8e8}
+.dash .s5dAiIcon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:#d4ecfa;color:#146c99;font-size:23px}
+.dash .dashboardPaymentPosition{padding:22px}
+.dash .dashboardSetNote{padding:19px 22px}
+:root[data-theme="dark"] .dash{--s5d-border:#3d4a5b;--s5d-shadow:0 14px 36px rgba(0,0,0,.12);background:#1e232c}
+:root[data-theme="dark"] .dash .sidebar{background:linear-gradient(180deg,#292f3a,#242a34);border-color:#3d4a5b}
+:root[data-theme="dark"] .dash .sidebar .nav:hover{background:#364353}
+:root[data-theme="dark"] .dash .sidebar .nav.active{background:#244a66;color:#d1ecff}
+:root[data-theme="dark"] .dash .workspace>header,:root[data-theme="dark"] .dash .workspace>.tabs{background:#292f3a}
+:root[data-theme="dark"] .dash .dashboardWelcome{background:linear-gradient(115deg,#193653,#20536c 70%,#196568)}
+:root[data-theme="dark"] .dash .dashboardMetric,:root[data-theme="dark"] .dash .dashboardPaymentPosition,:root[data-theme="dark"] .dash .dashboardQuickGrid button{border-color:#3d4a5b;background:#292f3a}
+:root[data-theme="dark"] .dash .s5dQuickGrid .s5dAiAction{background:linear-gradient(110deg,#223e52,#22453f);border-color:#3a6c7a}
+:root[data-theme="dark"] .dash .s5dAiIcon{background:#315b70;color:#e5f6ff}
+@media(max-width:1050px){.dash .dashboardQuickGrid.s5dQuickGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dash .dashboardWelcome{align-items:flex-start}}
+@media(max-width:720px){.dash .dashboardHome{padding:18px 12px 95px}.dash .dashboardWelcome{padding:23px 19px;border-radius:16px;gap:20px}.dash .dashboardWelcome .secondaryButton{width:100%}.dash .dashboardQuickGrid.s5dQuickGrid{grid-template-columns:1fr}.dash .s5dQuickGrid button{min-height:88px}.dash .workspace>header{padding:9px 11px;min-height:56px}.dash .dashboardMetric{min-height:136px;padding:17px}.dash .dashboardPaymentPosition{padding:17px}}
+@media(prefers-reduced-motion:reduce){.dash .s5dQuickGrid button{transition:none;transform:none!important}}

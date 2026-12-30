@@ -1,72 +1,8 @@
 import Link from "next/link";
 import PublicHeader from "../components/PublicHeader";
 import PublicFooter from "../components/PublicFooter";
-import { moduleSets, allModuleCount } from "../lib/moduleCatalog";
-
-export const metadata = {
-  title: "Features | Descrave Business Suite",
-  description: "Explore every Descrave Business Suite tool, from invoicing and financial documents to work records and business operations.",
-};
-
-const summaries = {
-  A: "Build the customer relationship, prepare documents, issue invoices and record payments.",
-  B: "Complete the financial paperwork that follows an invoice.",
-  C: "Keep everyday cash movements and business expenses organized.",
-  D: "Capture jobs, time and recurring rental records that feed into billing.",
-  E: "Prepare delivery and warranty documentation after an invoice is issued.",
-  F: "Maintain the staff, stock, asset, vehicle and company records that support daily operations.",
-};
-
-export default function FeaturesPage() {
-  return (
-    <div className="publicSite publicInner descraveFeatures">
-      <PublicHeader />
-      <main>
-        <section className="innerHero">
-          <div className="publicContainer">
-            <span className="sectionKicker">DESCRAVE BUSINESS SUITE · FEATURES</span>
-            <h1>All the practical tools behind your business.</h1>
-            <p>From the first quote to the final receipt, with the work records, financial documents and everyday business tools around it.</p>
-            <div className="moduleCountPill">{moduleSets.length} connected product groups · {allModuleCount} tools and capabilities</div>
-            <div className="heroActions centered">
-              <Link className="publicPrimaryButton" href="/signup">Get started</Link>
-              <Link className="publicSecondaryButton" href="/how-it-works">See how it works →</Link>
-            </div>
-          </div>
-        </section>
-
-        <section className="publicSection exactModules">
-          <div className="publicContainer">
-            <div className="centerIntro">
-              <span className="sectionKicker">EXPLORE THE SUITE</span>
-              <h2>Choose what fits the way you work.</h2>
-              <p>Six clear groups, with every currently listed tool shown below. Your business records stay within one workspace.</p>
-            </div>
-            <div className="exactModuleGrid">
-              {moduleSets.map((group, index) => (
-                <article key={group.set} id={`set-${group.set.toLowerCase()}`}>
-                  <div className="exactSetHead">
-                    <span>0{index + 1} / {moduleSets.length.toString().padStart(2, "0")}</span>
-                    <small>{group.short}</small>
-                  </div>
-                  <h2>{group.name}</h2>
-                  <p className="descraveFeatureSummary">{summaries[group.set]}</p>
-                  <ul>{group.items.map(item => <li key={item}><span aria-hidden="true">✓</span>{item}</li>)}</ul>
-                </article>
-              ))}
-            </div>
-            <div className="exactComplete">
-              <div>
-                <span className="sectionKicker">COMPLETE BUSINESS SUITE</span>
-                <h2>All six groups. One business workspace.</h2>
-                <p>Core Billing, Financial Documents, Cash & Expenses, Work & Billing, Fulfilment & Warranty, and Business Operations.</p>
-              </div>
-              <Link className="publicPrimaryButton" href="/pricing">Explore plans</Link>
-            </div>
-          </div>
-        </section>
-      </main>
-      <PublicFooter />
-    </div>
-  );
-}
+import {moduleSets,allModuleCount,assistCapabilities} from "../lib/moduleCatalog";
+export const metadata={title:"Features | Descrave Business Suite",description:"Explore Descrave's connected billing, operations, business records and AI assistance."};
+export default function FeaturesPage(){return <div className="publicSite publicInner d5bSite"><PublicHeader/><main><section className="d5bHero d5bHeroCentered"><div className="publicContainer"><span className="d5bEyebrow">EVERYDAY WORK, CONNECTED</span><h1>All the tools behind<br/><em>a business that moves.</em></h1><p>From your first quote to the records that follow. Everything organized around real work, with Descrave Assist helping you find information and prepare drafts.</p><div className="d5bPills"><span>{moduleSets.length} module sets</span><span>{allModuleCount} listed tools</span><span>✦ Descrave Assist</span></div><div className="d5bHeroButtons"><Link className="d5bAction solid" href="/signup">Get started →</Link><Link className="d5bAction light" href="/pricing">See plans</Link></div></div></section>
+<section className="d5bSection"><div className="publicContainer"><div className="d5bHeading"><span className="d5bEyebrow">THE FULL PRODUCT MAP</span><h2>Six sets. One connected workspace.</h2><p>Browse every listed tool without losing sight of how it fits your business.</p></div><div className="d5bModuleGrid">{moduleSets.map(group=><article key={group.set} id={`set-${group.set.toLowerCase()}`}><span className="d5bSetLetter">{group.set}</span><div><small>{group.set==='A'?'CORE + COMPLETE':'COMPLETE SUITE'}</small><h3>{group.name}</h3><p>{group.short}</p></div><ul>{group.items.map(item=><li key={item}>✓ {item}</li>)}</ul></article>)}</div></div></section>
+<section className="d5bSection d5bAiSection"><div className="publicContainer"><div className="d5bHeading"><span className="d5bEyebrow">AI BUILT INTO THE EXPERIENCE</span><h2>Meet Descrave Assist.</h2><p>Your personal business assistant for supported records, document discovery and draft preparation.</p></div><div className="d5bAiGrid">{assistCapabilities.map((item,i)=><article key={item.title}><span className="d5bAiIcon">{['✦','⌕','▤','✓'][i]}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div><div className="d5bCenterAction"><Link className="d5bAction solid" href="/pricing">Compare plans and AI credits →</Link></div></div></section></main><PublicFooter/></div>}
